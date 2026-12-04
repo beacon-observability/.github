@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/beacon-observability/beacon">Project overview</a>
-  ·
   <a href="https://beacon-observability.github.io/docs/">Documentation</a>
+  ·
+  <a href="https://github.com/beacon-observability/beacon-spec">Specifications</a>
   ·
   <a href="#projects">Projects</a>
   ·
@@ -28,7 +28,7 @@ Component implementations and release schedules are intentionally independent. A
 
 ## Start here
 
-- **Product and architecture:** [beacon](https://github.com/beacon-observability/beacon)
+- **Shared specifications:** [beacon-spec](https://github.com/beacon-observability/beacon-spec)
 - **User documentation:** [beacon-observability.github.io/docs](https://beacon-observability.github.io/docs/)
 - **Browser RUM:** [Rumable setup guide](https://beacon-observability.github.io/docs/rumable) and [English configuration page](https://beacon-observability.github.io/rumable/latest/setup/index.html)
 - **Documentation source:** [docs](https://github.com/beacon-observability/docs)
@@ -50,7 +50,7 @@ Component implementations and release schedules are intentionally independent. A
 
 ## Rust tracing with fastrace
 
-Fastrace is based on `fast/fastrace` and uses source-baseline synchronization without a GitHub fork relationship. Its first official Beacon source release is [v0.1.0](https://github.com/beacon-observability/fastrace/releases/tag/v0.1.0). Use the [versioned installation guide](https://github.com/beacon-observability/fastrace/blob/v0.1.0/docs/installation.md) for fixed-tag SDK dependencies and local DataKit OTLP/gRPC reporting. The [language entry](https://github.com/beacon-observability/beacon/blob/main/docs/languages.md#rust) links to the release and its acceptance scope. A possible future `beacon-rust` project based on OpenTelemetry Rust remains separate.
+Fastrace is based on `fast/fastrace` and uses source-baseline synchronization without a GitHub fork relationship. Its first official Beacon source release is [v0.1.0](https://github.com/beacon-observability/fastrace/releases/tag/v0.1.0). Use the [versioned installation guide](https://github.com/beacon-observability/fastrace/blob/v0.1.0/docs/installation.md) for fixed-tag SDK dependencies and local DataKit OTLP/gRPC reporting. The [Fastrace user guide](https://beacon-observability.github.io/docs/fastrace) links to the release and its acceptance scope. A possible future `beacon-rust` project based on OpenTelemetry Rust remains separate.
 
 ## Browser RUM with Rumable
 
@@ -68,7 +68,7 @@ Start with the [Rumable guide](https://beacon-observability.github.io/docs/rumab
 
 ## Contributing
 
-- Maintain cross-language product documentation and shared policies in [beacon](https://github.com/beacon-observability/beacon).
+- Maintain shared specifications and engineering guidelines in [beacon-spec](https://github.com/beacon-observability/beacon-spec).
 - Submit runtime instrumentation, browser RUM, tests, and release changes to the corresponding component repository.
 - Submit end-user documentation improvements to [docs](https://github.com/beacon-observability/docs).
 - Review the target repository's contribution guide and validation requirements before opening a pull request.
